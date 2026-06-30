@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CAC Audit 2026 — Srishti Manipal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css?v=13" />
+</head>
+<body>
+  <!-- generative background (Three.js canvas mounts here) -->
+  <div id="bg" aria-hidden="true"></div>
+
+  <!-- progress hairline -->
+  <div class="progress" id="progress"></div>
+
+  <!-- content layer -->
+  <main id="deck">
+
+    <!-- ============================================================
+         0 · TITLE
+         ============================================================ -->
+    <section class="slide center is-active" data-slide="0" data-state="default">
+      <div class="slide-inner">
+        <p class="kicker">Srishti Manipal · Audit 2026</p>
+        <h1 class="h-xl">Creative <span class="accent">&amp;</span> Applied Computation</h1>
+        <p class="lede">(CAC) · Audit Report</p>
+        <p class="meta">Mr. Vivek Garady, Mr. Ujjwal Agarwal, Dr. Venkata Chilukuri</p>
+        <p class="meta">30-June-2026</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         1 · AGENDA
+         ============================================================ -->
+    <section class="slide wide agenda-slide" data-slide="1" data-state="default">
+      <div class="slide-inner">
+        <h2 class="h-lg">Agenda</h2>
+        <ul class="agenda-bullets">
+          <li>Background
+            <ul>
+              <li>Evolution of Software Architecture</li>
+              <li>CAC curriculum coverage</li>
+            </ul>
+          </li>
+          <li>Understanding the CAC program</li>
+          <li>Program Highlights</li>
+          <li>Road Ahead</li>
+          <li>Equipping Students for the Future</li>
+          <li>Stakeholder Engagement</li>
+          <li>Audit Report</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         2 · DIVIDER — Evolution of Software Architecture
+         ============================================================ -->
+    <section class="slide divider" data-slide="2" data-state="evolution">
+      <div class="slide-inner">
+        <h2 class="h-lg">Evolution of Software <span class="accent">Architecture</span></h2>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         3 · ERAS TABLE
+         ============================================================ -->
+    <section class="slide wide" data-slide="3" data-state="evolution">
+      <div class="slide-inner">
+        <h2 class="h-md">Evolution of Software Architecture</h2>
+        <div class="stagger-group">
+          <div class="row row-head"><span>Era</span><span>Dominant Software Architecture / Trend</span></div>
+          <div class="row" data-hl="1"><span class="row-key">1980s</span><span class="row-val">Mainframes &amp; Monolithic Applications</span></div>
+          <div class="row" data-hl="2"><span class="row-key">1990s</span><span class="row-val">Client–Server Architecture &amp; Enterprise Integration (APIs, EDI, CORBA, COM)</span></div>
+          <div class="row" data-hl="3"><span class="row-key">2000s</span><span class="row-val">Service-Oriented Architecture (SOA), Web Services &amp; Early Cloud Computing</span></div>
+          <div class="row" data-hl="4"><span class="row-key">2010s</span><span class="row-val">Cloud-Native Applications, Microservices, Containers, DevOps</span></div>
+          <div class="row" data-hl="5"><span class="row-key">2020 – 2024</span><span class="row-val">AI Integration, Data Platforms, APIs, MLOps, Generative AI</span></div>
+          <div class="row" data-hl="6"><span class="row-key">2025+</span><span class="row-val">AI-Native Applications, Agentic AI, Multi-Agent Systems</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         4 · AI INTEGRATION ERA — DEEP DIVE
+         ============================================================ -->
+    <section class="slide wide deep-dive-slide dense" data-slide="4" data-state="evolution">
+      <div class="slide-inner">
+        <div class="deep-dive-header">
+          <h2 class="h-md">2020–2024: AI Integration Era</h2>
+          <div class="deep-dive-tags">
+            <span class="deep-dive-tag tag-red">Introduction</span>
+            <span class="deep-dive-tag tag-cyan">Fundamentals</span>
+            <span class="deep-dive-tag tag-orange">Intermediate</span>
+          </div>
+          <p class="deep-dive-note">Examples</p>
+        </div>
+        <div class="deep-dive-grid">
+          <div class="deep-dive-panel deep-dive-left">
+            <h3 class="h-md">2020–2024: AI Integration Era</h3>
+            <div class="panel-items">
+              <div class="panel-item" data-category="red">Data foundation<span>Data Engineering · Data Lakes · Data Warehouses · Data Fabric · Data Mesh</span></div>
+              <div class="panel-item" data-category="cyan">Data Science &amp; Analytics<span>Data Science · Business Intelligence · Predictive Analytics · Statistical Modelling</span></div>
+              <div class="panel-item" data-category="cyan">Machine Learning<span>Machine Learning · Deep Learning · Computer Vision · NLP · Recommendation Systems</span></div>
+              <div class="panel-item" data-category="orange">MLOps &amp; AI Engineering<span>MLOps · Feature Stores · Model Registry · Model Monitoring · CI/CD for ML</span></div>
+              <div class="panel-item" data-category="orange">Generative AI<span>Foundation Models · LLMs · Prompt Engineering · RAG · Fine-tuning</span></div>
+            </div>
+          </div>
+          <div class="deep-dive-panel deep-dive-right">
+            <h3 class="h-md">2025+: AI-Native Enterprise</h3>
+            <div class="panel-items">
+              <div class="panel-item" data-category="cyan">Foundation Models<span>Foundation Models</span></div>
+              <div class="panel-item" data-category="cyan">AI Agents<span>AI Agents · Multi-Agent Systems · Orchestration</span></div>
+              <div class="panel-item" data-category="orange">AI Copilots<span>Copilots · Vector Databases · Knowledge Graphs</span></div>
+              <div class="panel-item" data-category="orange">Agent Orchestration<span>Agent Orchestration</span></div>
+              <div class="panel-item" data-category="orange">AI Governance<span>AI Governance · Autonomous Business Processes</span></div>
+              <div class="panel-item" data-category="cyan">Integration &amp; Platforms<span>APIs, Microservices, Event Streaming, Cloud AI Services, AI APIs</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5 · AI-NATIVE ENTERPRISE (2025+)
+         ============================================================ -->
+    <section class="slide wide" data-slide="5" data-state="evolution">
+      <div class="slide-inner">
+        <h2 class="h-lg">2025+: AI-Native <span class="accent">Enterprise</span></h2>
+        <div class="pills stagger-group">
+          <span class="pill">Foundation Models</span>
+          <span class="pill">AI Agents</span>
+          <span class="pill">Multi-Agent Systems</span>
+          <span class="pill">AI Copilots</span>
+          <span class="pill">Agent Orchestration</span>
+          <span class="pill">Vector Databases &amp; Knowledge Graphs</span>
+          <span class="pill">AI Governance</span>
+          <span class="pill">Autonomous Business Processes</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         6 · DIVIDER — Understanding the CAC Program
+         ============================================================ -->
+    <section class="slide divider" data-slide="6" data-state="default">
+      <div class="slide-inner">
+        <h2 class="h-lg">Understanding the <span class="accent">CAC</span> Program</h2>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         7 · CAC BLUEPRINT / DESIGN PRINCIPLES
+         ============================================================ -->
+    <section class="slide wide blueprint-slide" data-slide="7" data-state="convergence" data-steps="3">
+      <div class="slide-inner">
+        <h2 class="h-md">CAC <span class="accent">Blueprint</span></h2>
+        <p class="prov-cap">Computer Science × Domains</p>
+        <div class="bp-stage">
+          <div class="bp-canvas" id="bp-canvas"></div>
+          <div class="bp-legend">
+            <div class="bp-row bp-dp" data-step="1"><span class="bp-swatch"></span><div><h4 class="h-md">Design Principles</h4></div></div>
+            <div class="bp-row bp-cs" data-step="2"><span class="bp-swatch"></span><div><h4 class="h-md">Computer Science</h4></div></div>
+            <div class="bp-domains" data-step="3">
+              <span class="bp-dlabel">Domains</span>
+              <ul>
+                <li>Nature conservation</li>
+                <li>Supply Chain Systems</li>
+                <li>Sociology</li>
+                <li>Medicine</li>
+                <li>Domain ‘n’</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="bp-extra">
+          <div class="pills" data-step="4">
+            <span class="pill">Inter-Disciplinary</span>
+            <span class="pill">Multi-Disciplinary</span>
+            <span class="pill">Trans-Disciplinary</span>
+          </div>
+          <div class="research-wrap" data-step="5">
+            <span class="prov-cap">Research Design</span>
+            <ul class="research-design">
+              <li>Problem Definition</li>
+              <li>Hypothesis Formulation</li>
+              <li>Sampling Strategy</li>
+              <li>Data Collection</li>
+              <li>Cleaning</li>
+              <li>Data Analysis</li>
+              <li>Qualitative Analysis</li>
+              <li>Validation &amp; Verification</li>
+              <li>Interpretation of Results</li>
+              <li>Findings &amp; Insights</li>
+              <li>Conclusions</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         8 · DIVIDER — Program Highlights
+         ============================================================ -->
+    <section class="slide divider" data-slide="8" data-state="default">
+      <div class="slide-inner">
+        <h2 class="h-lg">Program <span class="accent">Highlights</span></h2>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         9 · ANNUAL STUDENT INTAKE (D3)
+         ============================================================ -->
+    <section class="slide wide" data-slide="9" data-state="default">
+      <div class="slide-inner">
+        <h2 class="h-md">Annual Student Intake</h2>
+        <div id="chart-intake" class="chart-box"></div>
+        <div class="chart-stats stagger-group">
+          <div><span class="figure">+200%</span><p class="figure-label">growth · 2019 → 2026</p></div>
+          <div><span class="figure">33</span><p class="figure-label">students · 2026 cohort</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         10 · COURSE SELECTION ACROSS PROGRAMS (D3 radial)
+         ============================================================ -->
+    <section class="slide wide" data-slide="10" data-state="default">
+      <div class="slide-inner">
+        <h2 class="h-md">Course Selection Across Programs</h2>
+        <div id="chart-radial" class="chart-box"></div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         11 · OBSERVATIONS & CHALLENGES (3 stages)
+         ============================================================ -->
+    <section class="slide wide" data-slide="11" data-state="evolution">
+      <div class="slide-inner">
+        <h2 class="h-md">Observations &amp; Challenges</h2>
+        <div class="stages-viz">
+          <div class="stage-col" data-step="1">
+            <span class="stage-cap">Stage I<small>&lt; 2020</small></span>
+            <div class="stage-stack">
+              <div class="seg seg-emph" style="flex:6">Emphasis on Programming Skills</div>
+              <div class="seg seg-design" style="flex:2">Design</div>
+            </div>
+          </div>
+          <div class="stage-col" data-step="2">
+            <span class="stage-cap">Stage II<small>2020 to 2023</small></span>
+            <div class="stage-stack">
+              <div class="seg seg-emph" style="flex:6">Emphasis on Programming Skills</div>
+              <div class="seg seg-design" style="flex:2">Design</div>
+            </div>
+          </div>
+          <div class="stage-col" data-step="3">
+            <span class="stage-cap">Stage III<small>2023 +</small></span>
+            <div class="stage-stack">
+              <div class="seg seg-emph" style="flex:2">Emphasis on Programming Skills</div>
+              <div class="seg seg-genai" style="flex:4">Gen AI</div>
+              <div class="seg seg-design" style="flex:2">Design</div>
+            </div>
+          </div>
+          <div class="stage-q" data-step="4">?</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         12 · AN EXPERIMENT
+         ============================================================ -->
+    <section class="slide wide experiment-slide" data-slide="12" data-state="collapse">
+      <div class="slide-inner">
+        <h2 class="h-md">An Experiment</h2>
+        <p class="lede">A classroom exercise revealed that students relying primarily on generative AI produced <span data-lite="1" class="c-maroon">remarkably similar solutions</span>, with little originality or differentiation. This highlights the importance of <span data-lite="2" class="c-saffron">human curiosity, critical thinking, and design-led exploration</span> to create innovative solutions beyond AI-generated patterns.</p>
+        <h3 class="h-md spaced">What is the issue?</h3>
+        <ul class="list plain">
+          <li>People are adopting an <span data-lite="3" class="c-maroon">AI-first approach</span>, aiming to automate decisions, reduce costs, and increase speed.</li>
+          <li>Let the model decide. Human cognition is treated as latency, a tax on speed.</li>
+          <li>When intelligence becomes cheap and ubiquitous, <span data-lite="4" class="c-teal">judgment becomes the only durable source of competitive advantage</span>.</li>
+          <li>Organizations that fail to internalize this are not racing toward dominance. They are racing toward an algorithmic ceiling: a point where speed increases, <span data-lite="5" class="c-maroon">differentiation collapses</span>, and risk compounds invisibly.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         13 · DATA PROVENANCE / LINEAGE
+         ============================================================ -->
+    <section class="slide wide dense" data-slide="13" data-state="collapse">
+      <div class="slide-inner">
+        <h2 class="h-md">Data Provenance / Lineage</h2>
+        <div class="prov-grid">
+          <div data-step="1">
+            <p class="prov-cap">Three commonly used AI training data sets</p>
+            <div class="datasets">
+              <div class="dataset"><div class="cylinder cyl-c4"></div><span class="name">C4</span><span class="sub">Colossal, Cleaned, Crawled Corpus</span></div>
+              <div class="dataset"><div class="cylinder cyl-rw"></div><span class="name">Refined Web</span></div>
+              <div class="dataset"><div class="cylinder cyl-dolma"></div><span class="name">Dolma</span></div>
+            </div>
+          </div>
+          <div class="crisis" data-step="2">
+            <h4>Emerging crisis…</h4>
+            <ul>
+              <li>Over 14,000 web domains are included in the three data sets.</li>
+              <li>Many have revoked consent for data harvest.</li>
+              <li>The “Data wall” — the point at which all of the training data on the public internet has been exhausted.</li>
+              <li>Or the “Paywall” — data hidden behind paywalls.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="prov-quotes" data-step="3">
+          <div class="quote">
+            <p>For a decade, AI systems fed on a rare and valuable resource: human-generated data. The organic internet, messy, adversarial, creative, grounded in lived reality, provided variance. That variance mattered. It contained edge cases, contradictions, and anomalies. The raw material of judgment. That era is ending.</p>
+          </div>
+          <div class="quote">
+            <p>As documented by researchers at Rice University and Stanford, generative models increasingly train on outputs produced by other models, a recursive failure mode known as <strong>model autophagy</strong> (Rice Magazine; Stanford research on model collapse). In biological terms, this is inbreeding. In statistical terms, it is variance loss, Statistical inbreeding, etc.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         14 · ROAD AHEAD
+         ============================================================ -->
+    <section class="slide wide" data-slide="14" data-state="convergence">
+      <div class="slide-inner">
+        <h2 class="h-md">Learning loops on Top of AI models</h2>
+        <p class="prov-cap">Referred from Industry — Microsoft, Google, etc</p>
+        <div class="loop-wrap">
+          <svg class="loop-track" viewBox="0 0 1000 320" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <path id="loopPath" class="loop-path" d="M120,40 H880 Q960,40 960,120 V200 Q960,280 880,280 H120 Q40,280 40,200 V120 Q40,40 120,40 Z"/>
+            <circle class="loop-dot" r="6"><animateMotion dur="7s" repeatCount="indefinite"><mpath href="#loopPath"/></animateMotion></circle>
+          </svg>
+          <div class="loop-center"><span class="loop-bar">Business · Workflow · Process · etc</span></div>
+          <div class="loop-nodes">
+            <div class="loop-node" data-step="1"><h4>Human Capital</h4><p>Knowledge, judgment, relationships, ingenuity, pattern recognition, etc</p></div>
+            <div class="loop-node" data-step="2"><h4>AI Model</h4><p>The human capital is the training data</p></div>
+            <div class="loop-node" data-step="3"><h4>Synthetic Data</h4><p>Fed back to the workflow / process / core business processes</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         15 · WHAT CREATIVE CODING BUILDS FOR INDUSTRY (companion)
+         ============================================================ -->
+    <section class="slide wide" data-slide="15" data-state="convergence">
+      <div class="slide-inner">
+        <p class="kicker">04 — Road Ahead · Why this medium</p>
+        <h2 class="h-md">What Creative Coding Builds for Industry</h2>
+        <p class="lede">Creative coding makes CAC graduates hybrid practitioners — people who can both design and build. That dual fluency is exactly the profile creative-tech, product, and design-systems teams hire for.</p>
+        <div class="cards cols-4 stagger-group">
+          <div class="card">
+            <h3 class="h-md">Computational + Design Fluency</h3>
+            <p>They speak both code and design, translating fluidly between engineers and designers — the connective tissue cross-functional teams depend on.</p>
+            <span class="tag">UX / Product · Creative-Tech Studios</span>
+          </div>
+          <div class="card">
+            <h3 class="h-md">Generative &amp; Systems Thinking</h3>
+            <p>Trained to design rules and parameters, not one-off assets. This scales directly to design systems, parametric tooling, and procedural content.</p>
+            <span class="tag">Design Systems · Games · Motion</span>
+          </div>
+          <div class="card">
+            <h3 class="h-md">Rapid Prototyping</h3>
+            <p>Comfortable building interactive, testable prototypes fast in code — collapsing the distance between an idea and a validated decision.</p>
+            <span class="tag">Product Design · R&amp;D · Innovation Labs</span>
+          </div>
+          <div class="card">
+            <h3 class="h-md">Data &amp; Real-Time Interactivity</h3>
+            <p>Fluent at turning data, sensors, and live input into responsive visuals and interfaces — a core skill across modern digital products.</p>
+            <span class="tag">Data Viz · Installations · AR/VR · Frontend</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         16 · CREATIVE CODING IN THE WILD (companion)
+         ============================================================ -->
+    <section class="slide wide" data-slide="16" data-state="convergence">
+      <div class="slide-inner">
+        <h2 class="h-md">Where the Code Does Real Work</h2>
+        <p class="lede">Five live examples where creative coding isn't ornament — it navigates, explains, persuades, or makes data felt.</p>
+        <div class="examples stagger-group">
+          <div class="example"><div class="example-head"><span class="name">The Pudding</span><span class="url">pudding.cool</span></div><p class="what">Interaction does the explaining — data becomes empathy, not just charts.</p></div>
+          <div class="example"><div class="example-head"><span class="name">Stripe</span><span class="url">stripe.com</span></div><p class="what">Creative coding in service of clarity for a genuinely complex product.</p></div>
+          <div class="example"><div class="example-head"><span class="name">GitHub</span><span class="url">github.com</span></div><p class="what">A live WebGL globe turns abstract platform scale into something tangible.</p></div>
+          <div class="example"><div class="example-head"><span class="name">Bruno Simon</span><span class="url">bruno-simon.com</span></div><p class="what">The portfolio is a drivable 3D world — the medium proves the skill.</p></div>
+          <div class="example"><div class="example-head"><span class="name">Apple</span><span class="url">apple.com</span></div><p class="what">Scroll-driven 3D that explains the product, feature by feature.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         17 · EQUIPPING STUDENTS FOR THE FUTURE
+         ============================================================ -->
+    <section class="slide wide" data-slide="17" data-state="convergence" data-steps="3">
+      <div class="slide-inner">
+        <h2 class="h-lg">Equipping Students for the <span class="accent">Future</span></h2>
+        <div class="eq-stage">
+          <div class="eq-canvas" id="eq-canvas"></div>
+          <div class="eq-legend">
+            <div class="eq-row" data-step="1"><span class="eq-swatch s-dpi"></span><div><h4 class="h-md">Digital Public Infrastructure (DPI)</h4><p>Identity, Payment, &amp; Data Exchange</p></div></div>
+            <div class="eq-row" data-step="2"><span class="eq-swatch s-ondc"></span><div><h4 class="h-md">Open Network for Digital Commerce (ONDC)</h4></div></div>
+            <div class="eq-row" data-step="3"><span class="eq-swatch s-agri"></span><div><h4 class="h-md">Agri Stack</h4></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         18 · STAKEHOLDER ENGAGEMENT ACTIVITIES
+         ============================================================ -->
+    <section class="slide wide" data-slide="18" data-state="convergence">
+      <div class="slide-inner">
+        <h2 class="h-md">Collaborating with Industry, Alumni, and Academia to Shape Future-Ready Skills</h2>
+        <div class="flow">
+          <span class="flow-step" data-step="1">Stakeholders Identification</span>
+          <span class="flow-step" data-step="2">Consultation</span>
+          <span class="flow-step" data-step="3">Skill Gap Analysis</span>
+          <span class="flow-step" data-step="4">Curriculum Mapping</span>
+          <span class="flow-step" data-step="5">Validation</span>
+          <span class="flow-step" data-step="6">Implementation</span>
+          <span class="flow-step" data-step="7">Continuous Review</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         19 · Q & A
+         ============================================================ -->
+    <section class="slide center" data-slide="19" data-state="default">
+      <div class="slide-inner">
+        <h1 class="h-xl">Q <span class="accent">&amp;</span> A</h1>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         20 · DIVIDER — Annexure
+         ============================================================ -->
+    <section class="slide divider" data-slide="20" data-state="default">
+      <div class="slide-inner">
+        <h2 class="h-lg"><span class="accent">Annexure</span></h2>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         21 · 2025–2026 · UGPP Year 2  (charts 1–4)
+         ============================================================ -->
+    <section class="slide wide" data-slide="21" data-state="evolution">
+      <div class="slide-inner">
+        <p class="kicker">2025–2026 · Annexure</p>
+        <h2 class="h-md">UGPP <span class="accent">Year 2</span></h2>
+        <div class="multiples cols-4 stagger-group">
+          <div class="multiple" data-chart="ugpp" data-set="y2-studio-odd"><h4>Studio · ODD</h4><svg></svg></div>
+          <div class="multiple" data-chart="ugpp" data-set="y2-studio-even"><h4>Studio · EVEN</h4><svg></svg></div>
+          <div class="multiple" data-chart="ugpp" data-set="y2-workshop-odd"><h4>Workshop · ODD</h4><svg></svg></div>
+          <div class="multiple" data-chart="ugpp" data-set="y2-workshop-even"><h4>Workshop · EVEN</h4><svg></svg></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         22 · 2025–2026 · UGPP Year 3  (charts 5–8)
+         ============================================================ -->
+    <section class="slide wide" data-slide="22" data-state="evolution">
+      <div class="slide-inner">
+        <p class="kicker">2025–2026 · Annexure</p>
+        <h2 class="h-md">UGPP <span class="accent">Year 3</span></h2>
+        <div class="multiples cols-4 stagger-group">
+          <div class="multiple" data-chart="ugpp" data-set="y3-studio-odd"><h4>Studio · ODD</h4><svg></svg></div>
+          <div class="multiple" data-chart="ugpp" data-set="y3-studio-even"><h4>Studio · EVEN</h4><svg></svg></div>
+          <div class="multiple" data-chart="ugpp" data-set="y3-workshop-odd"><h4>Workshop · ODD</h4><svg></svg></div>
+          <div class="multiple" data-chart="ugpp" data-set="y3-workshop-even"><h4>Workshop · EVEN</h4><svg></svg></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         23 · DIVIDER — 2025 Audit Report
+         ============================================================ -->
+    <section class="slide divider" data-slide="23" data-state="default">
+      <div class="slide-inner">
+        <h2 class="h-lg">2025 <span class="accent">Audit Report</span></h2>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         24 · CHALLENGES
+         ============================================================ -->
+    <section class="slide wide" data-slide="24" data-state="collapse">
+      <div class="slide-inner">
+        <p class="kicker">2025 Audit Report</p>
+        <h2 class="h-md">Challenges</h2>
+        <div class="list stagger-group">
+          <div class="list-item"><span class="num">01</span><p>Expectation mismatch: Students must clearly be informed of course prerequisites.</p></div>
+          <div class="list-item"><span class="num">02</span><p>Mechanisms should be in place to prevent students from disengaging or aimlessly participating.</p></div>
+          <div class="list-item"><span class="num">03</span><p>Strategies to reduce mid-course attrition.</p></div>
+          <div class="list-item"><span class="num">04</span><p>Student attention deficit.</p></div>
+          <div class="list-item"><span class="num">05</span><p>The existing exercises and tasks are uninspiring and need to be redesigned.</p></div>
+          <div class="list-item"><span class="num">06</span><p>Impact of AI tools on the originality of student work.</p></div>
+          <div class="list-item"><span class="num">07</span><p>Immediate feedback on student progress and learning is absent.</p></div>
+          <div class="list-item"><span class="num">08</span><p>Design training is essential, as students currently have no grasp of the subject.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         25 · ACTION ITEMS
+         ============================================================ -->
+    <section class="slide wide dense" data-slide="25" data-state="convergence">
+      <div class="slide-inner">
+        <p class="kicker">2025 Audit Report</p>
+        <h2 class="h-md">Action items</h2>
+        <p class="lede">The cycle 1 mandatory Learning Unit (LU) needs to address the following:</p>
+        <div class="list stagger-group">
+          <div class="list-item"><span class="num">01</span><p>Programming concepts (OOPs, etc)</p></div>
+          <div class="list-item"><span class="num">02</span><p>Industry applications</p></div>
+          <div class="list-item"><span class="num">03</span><p>IT Ecosystem – Need to jump start them…</p></div>
+          <div class="list-item"><span class="num">04</span><p>Relevancy of the LU in industry/domain/practice. This needs to be addressed at the very beginning of the LU.</p></div>
+          <div class="list-item"><span class="num">05</span><p>Infusing Critical Thinking</p></div>
+          <div class="list-item"><span class="num">06</span><p>Look at local issues/problems</p></div>
+          <div class="list-item"><span class="num">07</span><p>Contemporary issues/problems</p></div>
+          <div class="list-item"><span class="num">08</span><p>Encourage experimentation</p></div>
+          <div class="list-item"><span class="num">09</span><p>Data collection and analysis</p></div>
+          <div class="list-item"><span class="num">10</span><p>Conclusion</p></div>
+        </div>
+        <div class="quote">
+          <p><strong>Problem-Driven Learning + Project Based Learning.</strong> Need better and effective formative assessment methods.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         26 · UGPP ODD SEM 2022 & 2023 (small multiples)
+         ============================================================ -->
+    <section class="slide wide" data-slide="26" data-state="evolution">
+      <div class="slide-inner">
+        <p class="kicker">Annexure · UGPP</p>
+        <h2 class="h-md">UGPP ODD SEM 2022 &amp; 2023</h2>
+        <div class="multiples stagger-group">
+          <div class="multiple" data-chart="ugpp" data-set="y2-studio-odd"><h4>Year 2 · Studio (ODD)</h4><svg></svg></div>
+          <div class="multiple" data-chart="ugpp" data-set="y2-workshop-odd"><h4>Year 2 · Workshop (ODD)</h4><svg></svg></div>
+          <div class="multiple" data-chart="ugpp" data-set="y3-studio-odd"><h4>Year 3 · Studio (ODD)</h4><svg></svg></div>
+          <div class="multiple" data-chart="ugpp" data-set="y3-workshop-odd"><h4>Year 3 · Workshop (ODD)</h4><svg></svg></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         27 · UGPP EVEN SEM 2022 (small multiples)
+         ============================================================ -->
+    <section class="slide wide" data-slide="27" data-state="evolution">
+      <div class="slide-inner">
+        <p class="kicker">Annexure · UGPP</p>
+        <h2 class="h-md">UGPP Even SEM 2022</h2>
+        <div class="multiples stagger-group">
+          <div class="multiple" data-chart="ugpp" data-set="y2-studio-even"><h4>Year 2 · Studio (EVEN)</h4><svg></svg></div>
+          <div class="multiple" data-chart="ugpp" data-set="y2-workshop-even"><h4>Year 2 · Workshop (EVEN)</h4><svg></svg></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         28 · UGPP EVEN SEM 2023 (small multiples)
+         ============================================================ -->
+    <section class="slide wide" data-slide="28" data-state="evolution">
+      <div class="slide-inner">
+        <p class="kicker">Annexure · UGPP</p>
+        <h2 class="h-md">UGPP Even SEM 2023</h2>
+        <div class="multiples stagger-group">
+          <div class="multiple" data-chart="ugpp" data-set="y3-studio-even"><h4>Year 3 · Studio (EVEN)</h4><svg></svg></div>
+          <div class="multiple" data-chart="ugpp" data-set="y3-workshop-even"><h4>Year 3 · Workshop (EVEN)</h4><svg></svg></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide center" data-slide="29" data-state="default">
+      <div class="slide-inner">
+        <h1 class="h-xl">THANK YOU</h1>
+        <p class="lede">Creative &amp; Applied Computation · Srishti Manipal</p>
+      </div>
+    </section>
+
+    <!-- ++ NEW SLIDES GO HERE: copy a <section class="slide"> block,
+         set data-slide and a data-state of default|evolution|collapse|convergence ++ -->
+
+  </main>
+
+  <!-- persistent chrome: the logo lives here, full-colour, every slide -->
+  <footer class="chrome">
+    <img class="logo" src="assets/logo.png"
+         alt="Srishti Manipal Institute of Art, Design and Technology — Manipal Academy of Higher Education" />
+    <div class="chrome-meta">
+      <span class="chrome-cap">Creative &amp; Applied Computation</span>
+      <span class="chrome-idx" id="idx">01 / 29</span>
+    </div>
+  </footer>
+
+  <div class="hint" aria-hidden="true">scroll · arrows · ⟶</div>
+
+  <!-- libs (vendored, offline) -->
+  <script src="lib/three.min.js"></script>
+  <script src="lib/gsap.min.js"></script>
+  <script src="lib/Observer.min.js"></script>
+  <script src="lib/ScrollTrigger.min.js"></script>
+  <script src="lib/d3.min.js"></script>
+  <script src="lib/p5.min.js"></script>
+  <!-- app -->
+  <script src="js/background.js?v=13"></script>
+  <script src="js/charts.js?v=13"></script>
+  <script src="js/sketches.js?v=13"></script>
+  <script src="js/matrix.js?v=13"></script>
+  <script src="js/app.js?v=13"></script>
+</body>
+</html>
